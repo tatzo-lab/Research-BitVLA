@@ -1,0 +1,15 @@
+Research-BitVLA
+
+This repository includes values and procedures adapted from the following projects.
+
+1. LIBERO (https://github.com/Lifelong-Robot-Learning/LIBERO), MIT License
+   The camera pose, table size and height, and initial joint positions of the tabletop
+   tasks are used in Scripts/src/dataset/simulator.py.
+
+2. OpenVLA-OFT (https://github.com/moojink/openvla-oft), MIT License
+   The observation format, the 10-step wait after reset and the gripper conversion in
+   Scripts/src/dataset/simulator.py and Scripts/src/model/postprocess.py follow its
+   LIBERO evaluation script.
+
+robot.cpp (https://github.com/Robot-cpp/robot.cpp, Apache License 2.0) and the BitVLA
+weights (MIT License) are not included. Scripts/README.md explains how to get them.
